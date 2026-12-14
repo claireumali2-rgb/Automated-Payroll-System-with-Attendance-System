@@ -54,10 +54,14 @@ StudentInfoSystem/
    - BCrypt.Net-Next
 4. Start the MySQL service in the XAMPP Control Panel.
 5. Create or import the automated_payroll_db database using phpMyAdmin.
-6. Open the AutomatedPayrollSystem.sln solution file in Visual Studio.
-7. Check the database connection settings in DBConnection.cs to ensure they match your MySQL configuration.
-8. Build the project by selecting Build → Build Solution.
-9. Press F5 or click Start to build and run the application.
-10. Log in using an existing administrator or SUPERADMIN account to access the system.
+6. Clone the Repository:
+   ```bash
+
+   ```
+8. Open the AutomatedPayrollSystem.sln solution file in Visual Studio.
+9. Check the database connection settings in DBConnection.cs to ensure they match your MySQL configuration.
+10. Build the project by selecting Build → Build Solution.
+11. Press F5 or click Start to build and run the application.
+12. Log in using an existing administrator or SUPERADMIN account to access the system.
 
 *Developed by Claire*
