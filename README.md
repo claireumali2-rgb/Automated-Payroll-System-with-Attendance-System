@@ -1,6 +1,8 @@
 ## Automated-Payroll-System-with-Attendance-System
 A C# Windows Forms-based Automated Payroll and Attendance Management System using MySQL database.
 
+   > Requirement for **SIA** (Systems Integration and Architecture).
+
 ## Group Members
 
 | Name |
@@ -56,12 +58,13 @@ StudentInfoSystem/
 5. Create or import the automated_payroll_db database using phpMyAdmin.
 6. Clone the Repository:
    ```bash
-
+            https://github.com/claireumali2-rgb/Automated-Payroll-System-with-Attendance-System.git
    ```
-8. Open the AutomatedPayrollSystem.sln solution file in Visual Studio.
-9. Check the database connection settings in DBConnection.cs to ensure they match your MySQL configuration.
-10. Build the project by selecting Build → Build Solution.
-11. Press F5 or click Start to build and run the application.
-12. Log in using an existing administrator or SUPERADMIN account to access the system.
+7. Open the AutomatedPayrollSystem.sln solution file in Visual Studio.
+8. Check the database connection settings in DBConnection.cs to ensure they match your MySQL configuration.
+9. Build the project by selecting Build → Build Solution.
+10. Press F5 or click Start to build and run the application.
+11. Log in using an existing administrator or SUPERADMIN account to access the system.
+
 
 *Developed by Claire*
