@@ -37,7 +37,7 @@ A C# Windows Forms-based Automated Payroll and Attendance Management System usin
 ## Project Structure
 
 ```
-StudentInfoSystem/
+AutomatedPayrollSystem/
 ├── Database/            
 ├── Forms/          
 ├── Models/               
